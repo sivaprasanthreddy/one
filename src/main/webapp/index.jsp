@@ -12,7 +12,8 @@
 	<h1 style="color: green; font-size: 40px;" align="center">hey am integrated tomcat..</h1>
 		<h1 style="color: green; font-size: 40px;" align="center">nexus integrated</h1>
 <h1 style="color: green; font-size: 40px;" align="center">check latest version</h1>
-	
+	<h1 style="color: green; font-size: 40px;" align="center">cool</h1>
+
 	
 	
 </body>
